@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-duplicate-enum-values */
 import type { CommandConfirmation } from './handles';
 
 /**
@@ -111,6 +112,7 @@ export enum ReportPacketLength {
 	DEVICE_VERSION = 0x08,
 	PROFILE = 0x80,
 	PROFILE_SETTING = 0x0a,
+	WAKE_UP_MODE = 0x08,
 }
 
 export enum ReportReadLength {
@@ -122,6 +124,7 @@ export enum ReportReadLength {
 	DEVICE_VERSION = 0x08,
 	PROFILE = 0x80,
 	PROFILE_SETTING = 0x0a,
+	WAKE_UP_MODE = 0x08,
 }
 
 /**

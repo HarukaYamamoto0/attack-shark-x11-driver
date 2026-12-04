@@ -2,28 +2,28 @@
 
 | Report ID | Payload |                   Description |
 |----------:|--------:|------------------------------:|
-|    `0x04` |    `51` |                           DPI |
-|    `0x05` |    `12` |              User Preferences |
-|    `0x06` |     `8` |                  Polling Rate |
-|    `0x07` |     `7` |                   Wakeup Mode |
-|    `0x08` |    `58` |                Button Mapping |
-|    `0x09` |    `63` |                         Macro |
-|    `0x0A` |     `7` |                  Read Profile |
-|    `0x0B` |     `7` |            Get Version Number |
-|    `0x10` |     `7` | Bootloader / recovery control |
-|    `0xA0` |     `7` |            Reading Report IDs |
-|    `0x22` |   `131` |                       Unknown |
-|    `0x24` |     `7` |                       Unknown |
-|    `0x25` |    `12` |                       Unknown |
-|    `0x26` |     `8` |                       Unknown |
-|    `0x27` |     `7` |                       Unknown |
-|    `0x28` |   `131` |                       Unknown |
-|    `0x29` |   `128` |                       Unknown |
-|    `0x2A` |   `130` |                       Unknown |
-|    `0x2B` |     `7` |                       Unknown |
-|    `0x2C` |     `3` |                       Unknown |
-|    `0x2D` |   `102` |                       Unknown |
-|    `0x2E` |     `4` |                       Unknown |
+|    `0x04` |    `0x33` |                           DPI |
+|    `0x05` |    `0xc` |              User Preferences |
+|    `0x06` |     `0x08` |                  Polling Rate |
+|    `0x07` |     `0x07` |                   Wakeup Mode |
+|    `0x08` |    `0x3a` |                Button Mapping |
+|    `0x09` |    `0x3f` |                         Macro |
+|    `0x0A` |     `0x07` |                  Read Profile |
+|    `0x0B` |     `0x07` |            Get Version Number |
+|    `0x10` |     `0x07` | Bootloader / recovery control |
+|    `0xA0` |     `0x07` |            Reading Report IDs |
+|    `0x22` |   `0x83` |                       Unknown |
+|    `0x24` |     `0x07` |                       Unknown |
+|    `0x25` |    `0x0c` |                       Unknown |
+|    `0x26` |     `0x08` |                       Unknown |
+|    `0x27` |     `0x07` |                       Unknown |
+|    `0x28` |   `0x83` |                       Unknown |
+|    `0x29` |   `0x80` |                       Unknown |
+|    `0x2A` |   `0x82` |                       Unknown |
+|    `0x2B` |     `0x07` |                       Unknown |
+|    `0x2C` |     `0x03` |                       Unknown |
+|    `0x2D` |   `0x66` |                       Unknown |
+|    `0x2E` |     `0x04` |                       Unknown |
 
 ## Report Id `0x2c`
 
